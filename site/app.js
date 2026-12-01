@@ -48,6 +48,7 @@
     document.querySelectorAll('[data-i18n]').forEach(function (el) { el.textContent = dict[el.getAttribute('data-i18n')]; });
     document.querySelectorAll('[data-i18n-placeholder]').forEach(function (el) { el.placeholder = dict[el.getAttribute('data-i18n-placeholder')]; });
     document.querySelectorAll('[data-i18n-title]').forEach(function (el) { el.title = dict[el.getAttribute('data-i18n-title')]; });
+    document.querySelectorAll('[data-i18n-href]').forEach(function (el) { el.href = dict[el.getAttribute('data-i18n-href')]; });
     $('memoInfo').setAttribute('aria-label', dict.memoInfo); $('memoPlay').setAttribute('aria-label', dict.memoPlay);
     $('vidPoster').setAttribute('src', '/media/memorable-' + lang + '.jpg');
     document.querySelectorAll('.langs a').forEach(function (a) {
@@ -184,7 +185,7 @@
   function makeWith(o) {
     var memo = memoReady() && (memoPools[lang] = memoPools[lang] || ASP.prepareMemo(ASP_MEMO[lang]));
     if (o.memo) return ASP.generateMemorable(o, memo);
-    // Off with 3 words: still a scene, noun-VERB-noun (Rafael, 3-nov-2026). Other word counts are random site words.
+    // Off: random common five-letter site words (Rafael, 1-dec-2026). memo.plain can still give a word count a shape; it is empty today.
     if (memo && memo.plain[o.words]) return ASP.generateMemorable(o, memo, null, memo.plain[o.words]);
     return ASP.generate(o, ASP_WORDS[lang]);
   }

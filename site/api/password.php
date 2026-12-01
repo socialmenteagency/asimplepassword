@@ -71,7 +71,7 @@ function load_words(string $lang): array {
 
 // Slots: N noun, V verb with an object, S verb on its own, A adjective (ES/PT: masculine|feminine,
 // counted by the length of its forms). F lists the feminine nouns. `plain` is the shape used
-// when "memorable" is off (3 words: noun-VERB-noun).
+// when "memorable" is off for a word count (empty since 1-dec-2026: off is always random site words).
 function load_memo(string $lang): array {
     $src = (string)file_get_contents(dirname(__DIR__) . "/memo-$lang.js");
     preg_match('/order:\s*(\{[^}]*\})/', $src, $o);
@@ -202,7 +202,7 @@ function generate_memorable(array $memo, string $shape, string $sep, bool $num, 
     return $pw;
 }
 
-// Off with 3 words is still a scene, noun-VERB-noun (as on the page); other counts are random site words.
+// Off: random common five-letter site words for every count (as on the page, since 1-dec-2026).
 $memo = load_memo($lang);
 $shape = $memorable ? $memo['order'][(string)$words] : ($memo['plain'][(string)$words] ?? null);
 $password = $shape

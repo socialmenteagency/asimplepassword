@@ -126,6 +126,8 @@ console.log(`ok — ${checked} generations checked`);
     const memo = prepareMemo(data);
     const sets = {};
     for (const c of ['N', 'V', 'S', 'A']) sets[c] = new Set(data[c].trim().split(/\s+/).flatMap(w => w.split('|')));
+    // Memorable words are 4 to 6 letters (Rafael, 1-dec-2026).
+    for (const c of ['N', 'V', 'S', 'A']) sets[c].forEach(w => assert.ok(w.length >= 4 && w.length <= 6, `${lang} ${c}: ${w} is not 4-6 letters`));
     const shapes = Object.entries(data.order).map(([k, v]) => [Number(k), v, null]).concat(Object.entries(data.plain).map(([k, v]) => [Number(k), v, v]));
     for (const [words, order, shape] of shapes) {
       for (let i = 0; i < 300; i++) {

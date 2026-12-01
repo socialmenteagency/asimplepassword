@@ -2,169 +2,115 @@
 // A adjective (ES/PT: masculine|feminine), F feminine nouns. Built by tools/words/picture.py.
 (window.ASP_MEMO = window.ASP_MEMO || {}).es = {
   order: {"2": "NS", "3": "NAS", "4": "NAVN", "5": "NAVNA"},
-  plain: {"3": "NVN"},
+  plain: {},
   N: `
-abanico abedul abeja abejorro abeto abridor abrigo abuela abuelo aceite aceitera aceituna acelga acequia acera actor actriz acuarela acuario agua
-aguacate aguja agujero ajedrez ajo ala alacena alambre alarma albatros alce aleta alfajor alfil alfiler alfombra alicate almendra almendro almohada
-almuerzo alondra alpaca altavoz alumna alumno amapola amatista ameba amiga amigo ampolla anchoa anciana anciano ancla andamio anguila anillo animal
-antena antifaz antorcha anzuelo aparador apio arado arbusto arca arce arco arcoiris ardilla arena arepa arete argolla armadura armario aro
-arpa arrecife arroyo arroz arveja asa asado asador ascensor asiento asno asta astilla atleta atole atril aula auto ave avellana
-avestruz avioneta avispa azada azalea azotea azucena azulejo babero babosa bacalao bagre balanza balde baldosa ballena ballesta balsa banana banano
-banco bandeja bandera banjo banqueta banquito bar baranda barba barbero barca barcaza barco barquito barra barriga barril barro basura basurero
-bata batata bate batido batidora batuta baya bebida becerro bellota beluga bengala bermuda berza besito beso bici bigote bikini billar
-billete bingo biombo birrete bisagra bisonte bistec bizcocho blusa boa boca bocina bodega boina bola boleto bolillo bolita bollito bolsa
-bolsillo bolsita bolso bombero bombilla bombillo bombita bombo borrador borrego bosque bota bote botella boxeador boya brasa brazo brioche brocha
-brocheta bruja buey bufanda buitre buque burbuja burrito bus butaca buzo caballo cabello cabeza cable cabra cabrita cabrito cacerola cachorro
-cactus cadena cafetera caja cajita calabaza calamar caldera caldero caldo calesita calle cama camello camino camisa camiseta canario canasta canasto
-candado cangrejo canguro canica canoa cantina capa capilla capucha cara carabela caracol caracola caramelo careta cargador carne carnero carpa carpeta
-carreta carrete carrito carro carroza carruaje carrusel carta cartel cartera cartero casa cascabel cascada casco caseta casita castillo castor catalejo
-catedral catre caverna cazo cazuela cebolla cebra ceja celular cena cencerro cenicero cepillo cerca cerdito cerdo cerebro cereza cerillo cerro
-cerrojo cesta cesto cetro ceviche chacal chal chaleco chalina chancla chapa chapita charango charco charola chayote chef chica chicha chicle
-chico chile chimenea chinche chip chispa chivito chivo choclo chofer chorro choza chupete chupito churro ciclista cielo ciervo cigarra cilantro
-cilindro cincel cine cinta cinto cintura circo ciruela ciruelo cirujano cisne clavel clavija clavo claxon closet club cobaya cobertor cobija
-cobra coche cochera cocina cocinera cocinero coco cocotero codo codorniz cofre cohete col colador colcha colegio coliflor colina collar colmena
-colmillo colorete columna columpio comedero comedor cometa comida comino compota coneja conejito conejo confite consola copa copita copo coral corbata
-corcho cordera cordero corneta corona corral correa corset cortina costilla cotorra coyote crema crepe cristal cruz cuaderno cuadro cubeta cubo
-cuchara cuchilla cuello cuenco cuerda cuerno cuerpo cuervo cueva culebra cuna curita dado dalia danta dardo dedal dedo delantal desayuno
-desierto despensa diablito diadema diamante diario dibujo diente disco disfraz dron ducha duende dulce duna durazno eclipse edificio elefante elfo
-elote embudo empanada enchufe enjambre ensalada erizo escalera escama escoba escombro escritor escuadra escudo escuela escultor esfera espada espalda espejo
-espina espinaca esponja esposa esposo espuela espuma esquina establo estaca estadio estanque estante estatua estera estrella estuche estufa etiqueta euro
-faja falda fango fantasma farmacia faro farol farola felpudo feria ficha fideo fiera fiesta fila filtro finca flamenco flan flauta
-flecha flor florero flotador foca foco fogata foso foto franela frasco frazada fregona freidora freno fresa fresno frijol fruta frutero
-fuego fuente funda fusible gacela gaita galaxia galgo galleta gallina gallito gallo gamba gancho ganso garaje garbanzo gardenia garganta garra
-garrafa garrote garza gaseosa gasolina gata gatito gato gaveta gaviota gazpacho gecko gelatina gema gemela gemelo geranio gigante gimnasio girasol
-gis glaciar globo gnomo golosina goma gong gorgojo gorila gorra gorrita gorrito gorro gota gotero grajo granero granizo granja granjera
-granjero granola grapa grifo grillo grosella grulla gruta guante guayaba guepardo guijarro guisante guiso guitarra gusano haba habanero hacha hada
-halo hamaca hamster hangar harina hebilla heladera heladero helado helecho heno hermana hermano herrero hervidor hiedra hielera hielo hiena hierba
-hierro higo higuera hija hijo hilo hocico hogaza hoguera hoja hojita hombre hombro honda hongo horchata hormiga horno hospital hotdog
-hotel hoyo hoz huerta huerto huesito hueso humo iguana inodoro insecto isla jabalina jabonera jacinto jaguar jarra jarro jaula jefa
-jefe jeringa jersey jirafa jitomate joya joyas jugo juguete jungla kayak kimono kiosco kiwi koala labial labio lacito ladrillo lagarto
-lago laguna lana lancha langosta lanza lata lavabo lavadora lazo lechuga lechuza lemur lengua lente lenteja leona leopardo letrero liana
-librero libreta libro licuado liebre lienzo liga lija lila lima limonada limonero lince linterna lira lirio lista litera llama llanta
-llave llavero lluvia lobo lodo lombriz lona lonchera lorito loro loto lulo luna lunar lupa luz maceta machete madeja madera
-madre madrina maestra maestro magnolia mago maleta maletero malla malteada mamey mamut mandil mandril manga mango manguera mani manija manivela
-mano manopla manta mantel mantis manubrio manzana manzano mapa mapache mar marcador marco marimba marinero mariposa marrano marte martillo mascota
-mayonesa mazmorra mazo mazorca mecedora mechero medalla medusa mejilla menta mercado merengue mesa mesita meteoro metro miel milano mirlo mochila
-mochuelo mofeta molino moneda monedero mono mopa mora morcilla mordedor morsa mortero mosca mosquito mostaza motel moto motor muchacha muchacho
-mueble muelle mujer mula muralla muro museo muslo nacho naranja naranjo nariz narval natilla nena nene nevera nido nieta nieto
-nieve ninja nopal novia novio nube nutria oboe oca ocarina ogro ojal ojo ola oliva olla ombligo orca oreja oro
-oruga osa osito oso ostra oveja ovillo pala palacio paleta palmera palo paloma palomo palta pan pancarta panda pantalla pantano
-pantera papel paquete paraguas parasol pared parka parque pastel patinete patito pato pavo payasa payaso pecera pecho pedal pegatina peine
-peineta pelo pelota pelotita peluca pelucas peluche peonza pepino pera percha perchero perdiz perezoso perfume perla perrera perrito perro persiana
-pesa pescado pescador pestillo petardo petunia pez piano picadora picaflor pie piedra piel pierna pijama pila pileta piloto pimienta pimiento
-pincel pincho pino pintor pintura pinza piojo pipa piragua pirata piruleta piscina piso pistacho pitillo pizarra pizza plancha planeta planta
-platillo platito plato playa plaza plomero pluma plumero podio polea polera polilla pollera pollita pollito pollo polluelo polo poncho poni
-popote porche portero poste postre potrillo potro pozo pradera princesa profesor puchero puente puerro puerta pulga pulgar pulpo pulsera puma
-pupitre puzle queso quiosco radiador radio rallador rama ramen ramita ramo rampa rana raqueta rata ratonera rayo rebanada red refresco
-refri regadera regaliz regalo regla reina reja rejilla reloj remo remolino remolque reno repisa repollo resorte retrato revista rey rienda
-roble robot roca rodaja rodilla rodillo rollo rombo ropa ropero rosa rosal rosca rostro rotonda rueda sable saco sal sala
-salero salsa salsera sandalia sandwich sapo sardina saturno sauna secador secadora sello selva semilla serrucho seta sierra silbato silla simio
-sirena sobre sobrina sobrino soga sol soldado sombrero sonrisa sopa soplete sortija sudadera suegra suegro suela suelo surtidor sushi tabla
-tablero tableta tablilla taburete tacho tachuela tacita tajada taladro tamal tambor tambora tamiz tango tanque tanqueta tapa tapadera tapete tapir
-taquilla tarjeta tarrito tarro tarta taxi taxista taza teatro techo tecla teclado teja tejado tela telar templo tenaza tenedor tenis
-tenista termita termo ternero terrario tetera tiara tienda tigre tijera timbre tina tinta tintero tiovivo tiza toalla toallita tobillo tocador
-tocino toldo tomate tonel topo tordo torero tormenta tornado tornillo toro toronja torpedo torre torta tortilla tortuga tostada tostador tractor
-traje trapo trenza triciclo trineo trofeo trompeta trompo tronco trono trucha tubito tubo tuerca turbante ukelele uniforme urraca uva vaca
-vainilla valija vaquero varilla varita vasito vaso vejiga vela velero veleta velita venado ventana verdura vestido vidrio viga vinagre vincha
-vinilo viola violeta visera visor vitrina volante volquete waffle wasabi wok yate yegua yelmo yema yerba yeso yogur yoyo yuca
-yugo yunque zafiro zancudo zanja zapallo zapato zapote zarpa zarza zombi zorro zumo
+abeja abrazo abrigo abuela abuelo aceite acera acero actor actriz adobe adorno adulta adulto agenda agente agua aguja alarma aldea
+aleta alfa alumna alumno amiga amigo ancla anillo antena arca arce arco arena arroyo arroz asado asilo asta astro atlas
+atleta aula aurora auto autor avena aviso azotea azufre baba baile balde balsa banana banca banco banda barba barca barco
+barra barril barrio barro basura bata bate batido bebida beso bici bigote bikini bingo blanco bloque blusa boca bocina bodega
+bola boleto bolsa bolso bombo bonito borde bordo bosque bota bote brazo brillo brisa broche broma bronce brote bruja buceo
+bucle buey buitre bulto buque busto cabeza cabina cable cabo cabra cacao cactus cadena caja cajero cajita caldo calle cama
+camino camisa campo canal cancha canela canto capa capo cara careta carga carne carpa carril carro carta cartel casa casco
+caseta casita cauce caucho cebada ceja celda cena ceniza centro cera cerca cerco cerdo cereal cero cerro cesta chapa charco
+chasis chavo chef cheque chica chicha chicle chico chip chispa chivo chofer chorro ciego cielo cierre ciervo cima cine cinta
+circo cisne ciudad clan clara clavo clip clon cloro closet club cobra cobre coche cocina coco codo cofre cohete colega
+colina collar color combo cometa comida compra conde conejo copa coral coro corona corral correa correo corro corta costa crema
+criada criado cruce cruz cuadra cuadro cuarto cuarzo cuatro cubo cuello cuenca cuento cuerda cuerno cuero cuerpo cuervo cueva cumbre
+cuna curry curva dado dama danza dedo delta diana diario dibujo diente diesel dije dinero dique disco docena doctor dorado
+dorso dosis dron ducha duende dulce duque encaje envase equipo escala escape escena escoba escudo esfera espada espejo espina esposa
+esposo espuma estufa euro examen faja falda faro fauna fecha feria fibra ficha fiera fiesta figura fila film filme filo
+filtro finca firma flauta flecha flor flota foco folio foro fosa foto franja frasco freno frente fresa fresco frijol fruta
+fruto fuego fuente funda gallo gancho ganso garaje garra garza gata gatito gato gemela gemelo genio gira globo golfo goma
+gong gorila gorra gorro gota granja grano grasa grifo gris grito guante guarda guiso gusano hacha hada halo harina haya
+helada helado hembra hielo hierba hierro hija hijo hilo hincha hito hocico hogar hoja hombre hombro honda hongo hora horno
+hotel hoyo hueco huella huerta huerto hueso humano humo icono imagen iris isla istmo jade jaguar jarabe jarra jaula jefa
+jefe jersey joven joya joyas juego juez jueza jugo jungla labio ladera lago laguna lana lancha lanza lata laurel lava
+lazo lecho lengua lente leona letra libro liceo liebre lienzo liga lila lima lino lira lista llama llano llave lluvia
+lobo local lodo logo loma lomo lona loro lote luna lunar lupa madera madre magia mago maleta malla malta mambo
+manada mancha mando manga mango manija mano manta manto manual mapa marca marco marea marfil marido marino marte masa mate
+maza mazo mecha media meme menta mero mesa metal metro micro miel mijo mina minero molde mole molino moneda mono
+monte mora morro mosca motel moto motor mozo mueble muelle mujer mula multa mundo mural muro museo muslo nacho nafta
+nana nariz nasa nata nave nena nene nevada nevera nicho nido niebla nieta nieto nieve ninja noche novela novia novio
+nube nuca nudo nuez oasis objeto obrera obrero oliva olivo olla onda oreja orilla oveja pala paleta palma palo paloma
+panda panel panza papel parche pared parque pasta pastel pasto pata patio pato pavo payaso pecho pedazo pelo pelota peluca
+pepa pepino pera perfil perla perro pesa pesca peso piano pibe piedra piel pienso pierna pieza pijama pila pilar pileta
+piloto pinar pincel pino pintor pinza pipa pirata piso pista pizza placa plano planta plato playa plaza plomo pluma podio
+poema poeta pollo polo popa portal posada postal poste poster postre potro pozo prado premio prenda prensa presa prima primo
+prisma proa pueblo puente puerta puerto pulgar pulpa pulpo pulso puma punta punto queso radar radio rama ramo rampa rana
+rata raya rayo receta recibo recta regalo regla reina reja reloj remo ribera risa roble robot roca rodeo rollo romero
+ronda ropa rosa rosca rostro rueda ruido ruina ruta sabina sable saco sala salida salsa salto santo sapo sastre sauce
+seda sello selva semana senda sensor sierra silla sirena sobre socia socio soda soga soja sombra sonda sopa soya subte
+sudor suegra suegro suelo suero sushi tabla taller tallo tambor tango tanque tapa tapia tarta taxi taza teatro techo tecla
+tejado tejido tela tele templo tenis termo tesoro texto tibia tienda tierra tigre timbre tina tinta tinte tira toalla tocado
+tocino tomate tope topo torero torno toro torre torso torta trago traje trampa trapo tribu trigo trofeo tronco trono trozo
+trucha trueno tubo turbo urna vaca vacuna valla valle vapor vara vaso vecina vecino vejiga vela velo vena venado venda
+verano verde vereda video vidrio viejo viento villa vinilo viola viuda vuelo vuelta yate yegua yerba yerno yeso yoga yogur
+yuca yugo zanja zapato zinc zorro zumo
 `,
   F: `
-abeja abuela aceitera aceituna acelga acequia acera actriz acuarela agua aguja ala alacena alarma aleta alfombra almendra almohada alondra alpaca
-alumna amapola amatista ameba amiga ampolla anchoa anciana ancla anguila antena antorcha arca ardilla arena arepa argolla armadura arpa arveja
-asa asta astilla aula ave avellana avioneta avispa azada azalea azotea azucena babosa balanza baldosa ballena ballesta balsa banana bandeja
-bandera banqueta baranda barba barca barcaza barra barriga basura bata batata batidora batuta baya bebida bellota beluga bengala bermuda berza
-bici bisagra blusa boa boca bocina bodega boina bola bolita bolsa bolsita bombilla bombita bota botella boya brasa brocha brocheta
-bruja bufanda burbuja butaca cabeza cabra cabrita cacerola cadena cafetera caja cajita calabaza caldera calesita calle cama camisa camiseta canasta
-canica canoa cantina capa capilla capucha cara carabela caracola careta carne carpa carpeta carreta carroza carta cartera casa cascada caseta
-casita catedral caverna cazuela cebolla cebra ceja cena cerca cereza cesta chalina chancla chapa chapita charola chica chicha chimenea chinche
-chispa choza cigarra cinta cintura ciruela clavija cobaya cobija cobra cochera cocina cocinera codorniz col colcha coliflor colina colmena columna
-cometa comida compota coneja consola copa copita corbata cordera corneta corona correa cortina costilla cotorra crema cruz cubeta cuchara cuchilla
-cuerda cueva culebra cuna curita dalia danta despensa diadema ducha duna empanada ensalada escalera escama escoba escuadra escuela esfera espada
-espalda espina espinaca esponja esposa espuela espuma esquina estaca estatua estera estrella estufa etiqueta faja falda farmacia farola feria ficha
-fiera fiesta fila finca flauta flecha flor foca fogata foto franela frazada fregona freidora fresa fruta fuente funda gacela gaita
-galaxia galleta gallina gamba gardenia garganta garra garrafa garza gaseosa gasolina gata gaveta gaviota gelatina gema gemela golosina goma gorra
-gorrita gota granja granjera granola grapa grosella grulla gruta guayaba guitarra haba hacha hada hamaca harina hebilla heladera hermana hiedra
-hielera hiena hierba higuera hija hogaza hoguera hoja hojita honda horchata hormiga hoz huerta iguana isla jabalina jabonera jarra jaula
-jefa jeringa jirafa joya joyas jungla laguna lana lancha langosta lanza lata lavadora lechuga lechuza lengua lenteja leona liana libreta
-liebre liga lija lila lima limonada linterna lira lista litera llama llanta llave lluvia lombriz lona lonchera luna lupa luz
-maceta madeja madera madre madrina maestra magnolia maleta malla malteada manga manguera manija manivela mano manopla manta mantis manzana marimba
-mariposa mascota mayonesa mazmorra mazorca mecedora medalla medusa mejilla menta mesa mesita miel mochila mofeta moneda mopa mora morcilla morsa
-mosca mostaza moto muchacha mujer mula muralla naranja nariz natilla nena nevera nieta nieve novia nube nutria oca ocarina ola
-oliva olla orca oreja oruga osa ostra oveja pala paleta palmera paloma palta pancarta pantalla pantera pared parka payasa pecera
-pegatina peineta pelota pelotita peluca pelucas peonza pera percha perdiz perla perrera persiana pesa petunia picadora piedra piel pierna pila
-pileta pimienta pintura pinza pipa piragua piruleta piscina pizarra pizza plancha planta playa plaza pluma polea polera polilla pollera pollita
-pradera princesa puerta pulga pulsera radio rama ramita rampa rana raqueta rata ratonera rebanada red regadera regla reina reja rejilla
-repisa revista rienda roca rodaja rodilla ropa rosa rosca rotonda rueda sal sala salsa salsera sandalia sardina sauna secadora selva
-semilla seta sierra silla sirena sobrina soga sonrisa sopa sortija sudadera suegra suela tabla tableta tablilla tachuela tacita tajada tambora
-tanqueta tapa tapadera taquilla tarjeta tarta taza tecla teja tela tenaza termita tetera tiara tienda tijera tina tinta tiza toalla
-toallita tormenta toronja torre torta tortilla tortuga tostada trenza trompeta trucha tuerca urraca uva vaca vainilla valija varilla varita vejiga
-vela veleta velita ventana verdura viga vincha viola violeta visera vitrina yegua yema yerba yuca zanja zarpa zarza
+abeja abuela acera actriz adulta agenda agua aguja alarma aldea aleta alfa alumna amiga ancla antena arca arena asta aula
+aurora avena azotea baba balsa banana banca banda barba barca barra basura bata bebida bici blusa boca bocina bodega bola
+bolsa bota brisa broma bruja cabeza cabina cabra cadena caja cajita calle cama camisa cancha canela capa cara careta carga
+carne carpa carta casa caseta casita cebada ceja celda cena ceniza cera cerca cesta chapa chica chicha chispa cima cinta
+ciudad clara cobra cocina colina cometa comida compra copa corona correa corta costa crema criada cruz cuadra cuenca cuerda cueva
+cumbre cuna curva dama danza diana docena dosis ducha escala escena escoba esfera espada espina esposa espuma estufa faja falda
+fauna fecha feria fibra ficha fiera fiesta figura fila finca firma flauta flecha flor flota fosa foto franja frente fresa
+fruta fuente funda garra garza gata gemela gira goma gorra gota granja grasa guarda hacha hada harina haya helada hembra
+hierba hija hoja honda hora huella huerta imagen isla jarra jaula jefa joya joyas jueza jungla ladera laguna lana lancha
+lanza lata lava lengua leona letra liebre liga lila lima lira lista llama llave lluvia loma lona luna lupa madera
+madre magia maleta malla malta manada mancha manga manija mano manta marca marea masa maza mecha media menta mesa miel
+mina moneda mora mosca moto mujer mula multa nafta nana nariz nasa nata nave nena nevada nevera niebla nieta nieve
+noche novela novia nube nuca nuez obrera oliva olla onda oreja orilla oveja pala paleta palma paloma panza pared pasta
+pata pelota peluca pepa pera perla pesa pesca piedra piel pierna pieza pila pileta pinza pipa pista pizza placa planta
+playa plaza pluma popa posada postal prenda prensa presa prima proa puerta pulpa punta radio rama rampa rana rata raya
+receta recta regla reina reja ribera risa roca ronda ropa rosa rosca rueda ruina ruta sabina sala salida salsa seda
+selva semana senda sierra silla sirena socia soda soga soja sombra sonda sopa soya suegra tabla tapa tapia tarta taza
+tecla tela tele tibia tienda tierra tina tinta tira toalla torre torta trampa tribu trucha urna vaca vacuna valla vara
+vecina vejiga vela vena venda vereda villa viola viuda vuelta yegua yerba yuca zanja
 `,
   V: `
-abanica abraza abre abrocha absorbe acaricia acecha acerca acomoda acuesta acurruca adereza adorna afina afloja agacha agarra agita agradece agrega
-aguanta agujerea alcanza alegra aleja alimenta alisa alza ama amarra amasa amontona anima anota anuda anuncia apaga apila aplana aplasta
-apoya apunta arrastra arregla arroja arruga asa aspira asusta ata ataca atisba atrapa avienta ayuda baja balancea barre bate batea
-bendice besa bloquea bombea borda borra busca cabalga calca calienta calma calza cambia cansa canta carga cata cava caza celebra
-cepilla choca chuta cierra clava cobra coloca colorea come comienza comparte compra conduce congela consuela contesta copia corta cose cruza
-cubre cuece cuela cuelga cuenta cuida cultiva declama decora defiende deja deletrea derrama derriba derrite desata descarga desgarra desinfla despide
-desplaza destapa detiene devora devuelve dibuja dice dirige discute divide dobla ducha duda echa elige elimina empaca empapa empieza empuja
-encadena enciende encoge enfada engancha engulle enjuaga enlaza enoja enrolla enrosca ensarta ensaya entiende entierra entona entra entrega envuelve escala
-escapa escarba esconde escribe escucha esculpe escupe escurre esparce espera esquiva estampa estira estruja estudia evapora evita excava exige explica
-expresa exprime extiende felicita festeja fija filtra finge firma forma frena friega frota frunce funde golpea graba grita habla hiela
-hierve hilvana hojea hornea huele hunde husmea imita inclina infla inunda jala juega lanza lava lee levanta limpia llama llena
-lleva lustra machaca mancha maneja martilla masajea masca mastica mece menea mezcla mima mira modela moja moldea molesta monta muele
-muerde muestra mueve murmura navega niega observa olfatea olvida oprime ordena oye paga palmea palpa para parte pasa patea pega
-peina pela pellizca perfora persigue pesa pesca picotea pide piensa pierde pilota pinta pisa pisotea plancha poda pone posa predica
-pregunta prende prepara presta proclama protege provoca prueba pule pulsa quema quiere quita ralla rasca rasga raspa rastrea raya rebana
-recita recoge recorta redobla regatea relame remoja remueve reparte repica retuerce revienta revuelve riega rima riza rodea roe rompe roza
-saborea saca sacude salpica saluda sazona seca sella siembra sienta sigue sirve soba sopla sorbe sube subraya succiona suelda suelta
-sujeta sumerge surca susurra tala taladra talla tantea tararea teclea teje tiende tira toca toma topa trae traga trapea traza
-trenza trepa tuerce tuesta unta usa vaporiza vende vierte vigila vira visita viste voltea vota vuelca zambulle zarandea
+aborda abraza abre acecha acerca aclara activa acusa adapta admira adopta adora aferra afloja agarra agita agota agrega agrupa ahoga
+ahorra alaba alarga alarma alegra aleja alerta aloja alza anima anota apaga apoya apunta arroja arruga aspira asusta ataca aterra
+atrapa ayuda baja barre bate besa borda borra brinda bromea burla busca cabe caduca cala calza cambia cansa canta capta
+carga centra cesa checa choca cierra clava cobra coloca come comete compra copia corta cotiza crece cruza cubre cuela cuelga
+cuida cursa debuta dedica deduce deja delata desata dibuja dice dirige divide dobla echa edita educa eleva elige emana emerge
+emplea empuja encara enfada enfoca enlaza enoja entra erige escapa escoge escupe espera estima estira evita exhibe exige extrae falla
+fija filma filtra finge forja forma frena fuma funde goza graba grita habita habla hereda hierve huele hunde ignora iguala
+imita impone incita induce inunda invade invoca irrita jala juega late libera lidera limpia lleva lucha maneja merece miente milita
+mira moja mola monta motiva muerde mueve navega niega nutre obliga ocurre odia olvida omite opina opone opta ordena paga
+pasa patea pega pela pesa pide piensa pierde pilla pincha pinta pisa pone porta posa posee postea prende presta pulsa
+quema quiere quita rasca recoge relaja relata remata remite repara repasa resume reta retira retoma revela revive rinde rodea rompe
+roza saca sacude saluda seduce sella sigue simula sirve somete sopla sube suelta sujeta tala tiende tira toca tolera toma
+topa trae traga tuitea ubica urge valora vende vibra vierte vigila viste voltea vota vuelca
 `,
   S: `
-abanica abraza abre abrocha absorbe acaricia acecha acerca acomoda acuesta acurruca adereza adorna afina afloja agacha agarra agita agradece agrega
-aguanta agujerea alcanza alegra aleja aletea alimenta alisa almuerza alza ama amarra amasa amontona anda anima anota anuda anuncia apaga
-apila aplana aplasta aplaude apoya apunta arde arrastra arregla arroja arruga asa asiente asoma aspira asusta ata ataca atisba atrapa
-avanza avienta ayuda baila baja balancea balbucea bambolea barre bate batea bendice besa bloquea bombea borda borra bosteza brama brilla
-brinca brota bucea bufa burbujea busca cabalga cabecea cacarea cae calca calienta calla calma calza cambia camina cansa canta carga
-cata cava caza celebra cepilla charla chilla chispea choca chorrea chuta cierra circula clava cobra coloca colorea columpia come comienza
-comparte compra conduce congela consuela contesta copia corre corretea corta cose crepita cruje cruza cubre cuece cuela cuelga cuenta cuida
-cultiva declama decora defiende deja deletrea derrama derriba derrite desagua desata desayuna descansa descarga desfila desgarra desinfla desliza despega despide
-desplaza destapa destella detiene devora devuelve dibuja dice dirige discute divide dobla ducha duda duerme echa elige elimina empaca empapa
-empieza empuja encadena enciende encoge enfada engancha engulle enjuaga enlaza enoja enrolla enrosca ensarta ensaya entiende entierra entona entra entrega
-envuelve escala escapa escarba esconde escribe escucha esculpe escupe escurre esparce espera espira esquiva estalla estampa estira estruja estudia evapora
-evita excava exige explica explota expresa exprime extiende felicita festeja fija filtra finge firma flamea florece flota fluye forma frena
-friega frota frunce funde galopa gatea gira golpea gotea graba grita habla hiela hierve hilvana hojea hornea huele humea hunde
-husmea huye imita inclina infla inunda jadea jala juega juguetea lanza lava lee levanta limpia llama llega llena lleva llora
-llueve lustra machaca mancha maneja marcha martilla masajea masca mastica maulla mece menea mezcla mima mira modela moja moldea molesta
-monta muele muerde muestra mueve muge murmura nada navega niega observa olfatea olvida ondea ondula oprime ordena oscila oye paga
-palidece palmea palpa para parpadea parte pasa pasea patalea patea patina pedalea pega peina pela pellizca perfora persigue pesa pesca
-pia picotea pide piensa pierde pilota pinta pisa pisotea pita pivota plancha poda pone posa predica pregunta prende prepara presta
-proclama protege provoca prueba pule pulsa quema quiere quita ralla rasca rasga raspa rastrea raya rebana rebota rebuzna recita recoge
-recorta redobla regatea regresa relame relincha reluce rema remoja remueve reparte repica repta resbala resopla respira retuerce retumba revienta revuelve
-reza riega rima riza rodea roe rompe ronca roza ruboriza rueda ruega ruge saborea saca sacude sale salpica salta saluda
-sazona seca sella siembra sienta sigue silba sirve soba sonroja sopla sorbe sube subraya succiona suda suelda suelta suena sufre
-sujeta sumerge surca surfea suspira susurra tala taladra talla tambalea tantea tararea teclea teje tiembla tiende tira tirita titila toca
-toma topa tose trae traga trapea traza trenza trepa tropieza trota truena tuerce tuesta ulula unta usa vaporiza vende viaja
-viene vierte vigila vira visita viste vitorea vive voltea vota vuela vuelca vuelve zambulle zarandea zumba
+aborda abraza abre acecha acerca aclara activa acusa adapta admira adopta adora aferra afloja agarra agita agota agrega agrupa ahoga
+ahorra alaba alarga alarma alegra aleja alerta aloja alza anda anima anota apaga apoya apunta arde arroja arruga asoma aspira
+asusta ataca aterra atrapa avanza ayuda baila baja barre bate besa borda borra brilla brinda bromea brota burla busca cabe
+caduca cala calla calza cambia camina cansa canta capta carga centra cesa charla checa choca cierra clava cobra coloca come
+compra copia corre corta cotiza crece cruza cubre cuela cuelga cuida cursa debuta dedica deduce deja delata desata dibuja dice
+dirige divide dobla duerme echa edita educa eleva elige emana emerge emplea empuja encara enfada enfoca enlaza enoja entra erige
+escapa escoge escupe espera estima estira evita exhibe exige extrae falla fija filma filtra finge fluye forja forma frena fuma
+funde gira goza graba grita habita habla hereda hierve huele hunde huye ignora iguala imita impone incita induce inunda invade
+invoca irrita jala juega late libera lidera limpia llega lleva llora llueve lucha maneja merece miente milita mira moja mola
+monta motiva muerde mueve nace navega niega nutre obliga ocurre odia olvida omite opina opone opta ordena oscila paga pasa
+pasea patea pega pela pesa pide piensa pierde pilla pincha pinta pisa pita pone porta posa posee postea prende presta
+pulsa quema quiere quita rasca recoge relaja relata remata remite repara repasa resume reta retira retoma revela revive reza rinde
+rodea rompe ronca roza ruega saca sacude salta saluda sangra seduce sella sigue simula sirve somete sopla sube suda suelta
+suena sufre sujeta tala tarda tiende tira toca tolera toma topa trae traga tuitea ubica urge valora vende viaja vibra
+viene vierte vigila viste vive voltea vota vuela vuelca vuelve yace
 `,
   A: `
-abierto|abierta aburrido|aburrida aceitoso|aceitosa achatado|achatada activo|activa adornado|adornada adulto|adulta agitado|agitada agrio|agria agudo|aguda ahumado|ahumada aireado|aireada ajustado|ajustada alargado|alargada alegre alerta alto|alta amable amargo|amarga amarillo|amarilla
-amplio|amplia ancho|ancha anciano|anciana angosto|angosta animado|animada antiguo|antigua anudado|anudada apagado|apagada apestoso|apestosa ardiente arenoso|arenosa arrugado|arrugada asado|asada astuto|astuta asustado|asustada atado|atada atento|atenta atrevido|atrevida atroz audaz
-azul azulado|azulada bajito|bajita bajo|baja barbudo|barbuda barroso|barrosa batido|batida beige bello|bella blanco|blanca blandito|blandita blando|blanda bonito|bonita boscoso|boscosa brilloso|brillosa brioso|briosa brumoso|brumosa bueno|buena burdeos caliente
-callado|callada calmado|calmada calmo|calma caluroso|calurosa calvo|calva candente canela cansado|cansada caoba caqui cargado|cargada celeste celoso|celosa cereza cerrado|cerrada chico|chica chiquito|chiquita chistoso|chistosa ciruela claro|clara
-cobrizo|cobriza cocido|cocida colorido|colorida contento|contenta coral cortado|cortada cortito|cortita corto|corta crema cremoso|cremosa crudo|cruda cruel cuadrado|cuadrada cubierto|cubierta curioso|curiosa curvo|curva decidido|decidida decorado|decorada denso|densa doble
-dorado|dorada dormido|dormida dulce durito|durita duro|dura elegante empapado|empapada enojado|enojada enorme esbelto|esbelta escamoso|escamosa espeso|espesa espinoso|espinosa espumoso|espumosa estrecho|estrecha falso|falsa famoso|famosa fangoso|fangosa feliz feroz
-fibroso|fibrosa fiestero|fiestera fino|fina firme flamante flexible flojo|floja floral floreado|floreada florido|florida fornido|fornida fragante fresco|fresca frito|frita frondoso|frondosa fruncido|fruncida frutal fucsia fuerte gastado|gastada
-gigante gomoso|gomosa gozoso|gozosa gracioso|graciosa granate grande grandote|grandota grasoso|grasosa gris grueso|gruesa hediondo|hedionda helado|helada hermoso|hermosa hervido|hervida hinchado|hinchada holgado|holgada horneado|horneada horrible hueco|hueca humeante
-inflado|inflada inmenso|inmensa inquieto|inquieta jabonoso|jabonosa joven jugoso|jugosa lanudo|lanuda largo|larga lento|lenta ligero|ligera lila limpio|limpia lindo|linda liso|lisa listo|lista llenito|llenita lleno|llena lluvioso|lluviosa lodoso|lodosa luminoso|luminosa
-lustroso|lustrosa maduro|madura magenta malo|mala malva manchado|manchada manso|mansa marchito|marchita mareado|mareada marino|marina mate mediano|mediana mezclado|mezclada mojado|mojada molido|molida morado|morada moteado|moteada movido|movida mudo|muda nacarado|nacarada
-naranja negruzco|negruzca nervioso|nerviosa nevado|nevada nublado|nublada ocupado|ocupada oliva oloroso|olorosa ondulado|ondulada opaco|opaca ordenado|ordenada oscuro|oscura partido|partida pedroso|pedrosa pegajoso|pegajosa peinado|peinada pelado|pelada peludo|peluda perezoso|perezosa perfecto|perfecta
-picado|picada picante pillo|pilla pintado|pintada plano|plana plateado|plateada pobre poderoso|poderosa podrido|podrida polar poroso|porosa potente precioso|preciosa profundo|profunda pulido|pulida punteado|punteada quemado|quemada quieto|quieta radiante rallado|rallada
-ralo|rala ramoso|ramosa rancio|rancia raro|rara rasposo|rasposa rayado|rayada rebelde recio|recia recto|recta redondo|redonda relleno|rellena rizado|rizada robusto|robusta rocoso|rocosa rojito|rojita rojizo|rojiza rojo|roja rollizo|rolliza romo|roma ronco|ronca
-rosa rosadito|rosadita rosado|rosada roto|rota rugoso|rugosa ruidoso|ruidosa sabroso|sabrosa salado|salada salvaje sano|sana satinado|satinada seco|seca sediento|sedienta sedoso|sedosa sepia sereno|serena silbante soleado|soleada sonoro|sonora sordo|sorda
-suave sucio|sucia suelto|suelta templado|templada tenue terrible terroso|terrosa terso|tersa tibio|tibia tierno|tierna torcido|torcida torpe tosco|tosca tostado|tostada travieso|traviesa tropical tupido|tupida turbio|turbia turquesa usado|usada
-valiente vaporoso|vaporosa veloz ventoso|ventosa verde verdoso|verdosa vibrante viejo|vieja violeta viscoso|viscosa vistoso|vistosa vivaz vivo|viva voraz
+activo|activa adulto|adulta aguado|aguada agudo|aguda alegre alerta alto|alta amable amante amargo|amarga amplio|amplia ancho|ancha apache asado|asada astuto|astuta atado|atada atento|atenta atroz audaz azul
+bajo|baja batido|batida bebido|bebida bello|bella blanco|blanca blando|blanda bonito|bonita borde bravo|brava bronco|bronca brusco|brusca brutal bueno|buena calvo|calva canela canino|canina canso|cansa caribe caro|cara casado|casada
+casero|casera celoso|celosa chico|chica ciego|ciega claro|clara cocido|cocida coral corto|corta crema crudo|cruda cruel deluxe denso|densa dental divino|divina doble dorado|dorada dorsal dulce duro|dura
+echado|echada enorme escaso|escasa espeso|espesa exacto|exacta facial falso|falsa famoso|famosa feliz feroz fiero|fiera fino|fina firme flojo|floja floral fluido|fluida fresco|fresca frito|frita fuerte fugaz
+gemelo|gemela grande gris grueso|gruesa guapo|guapa guiado|guiada harto|harta hecho|hecha helado|helada hippie hondo|honda hostil hueco|hueca humano|humana inerte infame joven jugoso|jugosa largo|larga lejano|lejana
+lento|lenta ligero|ligera lila limpio|limpia lindo|linda liso|lisa listo|lista llano|llana lleno|llena lujoso|lujosa maduro|madura malo|mala manso|mansa marino|marina masivo|masiva mate medio|media menudo|menuda metido|metida minero|minera
+mixto|mixta mojado|mojada molido|molida mono|mona morado|morada movido|movida mudo|muda mural nevado|nevada obrero|obrera odioso|odiosa oliva opaco|opaca oscuro|oscura oval pardo|parda pelado|pelada peludo|peluda picado|picada pillo|pilla
+plano|plana pobre poco|poca polaco|polaca polar postal puro|pura quieto|quieta quinto|quinta raro|rara recto|recta reptil ritual rival rojo|roja romo|roma rosa rosado|rosada roto|rota rubio|rubia
+rudo|ruda rural salado|salada salvo|salva sano|sana santo|santa seco|seca sereno|serena severo|severa sobrio|sobria solito|solita solo|sola sonoro|sonora sordo|sorda suave sucio|sucia suelto|suelta sumiso|sumisa sumo|suma tapado|tapada
+tenso|tensa tenue tibio|tibia tierno|tierna tinto|tinta torpe tribal turbio|turbia urbano|urbana usado|usada vacuno|vacuna vago|vaga vasto|vasta vecino|vecina veloz verde viejo|vieja viral viudo|viuda vivido|vivida
+vivo|viva vocal zurdo|zurda
 `
 };

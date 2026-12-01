@@ -26,3 +26,7 @@ caca braga bragas hueva acoso ingle gueto cerda cerdas pechos sexto culpable
 xixi rabo rabos urina peitos furto criminal besta campinas
 # Ethnic or national labels read badly as password adjectives (memo pools, 23-sep-2026)
 afro africano africana celta
+# 1-dec-2026, common5.py: frequent words the reviewers let through (nationalities, religion, dark or loaded words)
+demon widow wrath venom riots rehab theft curse pagan psalm saint monks lover karma
+persa sirio sueca sueco rusas turca vasca mayas chile etnia
+russa turca sueca pariu seita

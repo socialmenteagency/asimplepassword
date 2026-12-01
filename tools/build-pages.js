@@ -108,6 +108,7 @@ function build(template, lang) {
   });
   h = h.replace(/(data-i18n-title="(\w+)"[^>]*?\btitle=")[^"]*"/g, (m, open, key) => open + escAttr(d[key]) + '"');
   h = h.replace(/(data-i18n-placeholder="(\w+)"[^>]*?\bplaceholder=")[^"]*"/g, (m, open, key) => open + escAttr(d[key]) + '"');
+  h = h.replace(/\bhref="[^"]*"(\s+data-i18n-href="(\w+)")/g, (m, attr, key) => 'href="' + escAttr(d[key]) + '"' + attr);
   one(/(id="memoInfo"[^>]*aria-label=")[^"]*"/, (m, open) => open + escAttr(d.memoInfo) + '"');
   one(/(id="memoPlay"[^>]*aria-label=")[^"]*"/, (m, open) => open + escAttr(d.memoPlay) + '"');
   one(/(id="vidPoster" src="\/media\/memorable-)\w+(\.jpg")/, (m, a, b) => a + lang + b);

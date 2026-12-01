@@ -15,6 +15,16 @@ with 5-letter words as the default pool.
 4. **Build** (`build_words.py`): approved words minus `blocklist.txt`, ranked by frequency,
    capped at 1,800 five-letter words (the Spanish and Portuguese lists end up near 1,140 because accented words are excluded) and 300–600 for the other lengths, then shuffled. Plurals of approved words are added when wordfreq knows them (gato → gatos).
 
+**5-letter pool, rebuilt 1-dec-2026 (`common5.py`, Rafael: "like perchance.org/fiveletter").** It keeps only common
+words: today's 5-letter words with Zipf ≥ 3.5, plus any a–z 5-letter word that frequent that two NaN reviewers
+(`deepseek-v4-flash`, `glm5.3-flash`) call a real everyday word (plurals, verb forms and small words like `about` are
+fine; names, brands, foreign words and missing accents are not), both safety scores under 2, and in ES/PT no verb with
+an attached pronoun (darle, hazlo). EN 1,555, ES 1,200, PT 1,278 words. The other lengths are unchanged.
+
+```
+./venv/bin/python common5.py review && ./venv/bin/python common5.py build
+```
+
 The shuffle is cosmetic. Security comes from `site/gen.js`, which draws every word
 uniformly with `crypto.getRandomValues`, so list order doesn't matter.
 
@@ -38,14 +48,15 @@ Portuguese an adjective is stored as `masculine|feminine` (same length) and agre
 |---|---|---|---|---|
 | EN, memorable | NS | ANS `brave-APPLE-dances` | ANVN | ANVAN |
 | ES/PT, memorable | NS | NAS `manzana-VALIENTE-baila` | NAVN | NAVNA |
-| memorable off | random | NVN `panda-KICKS-pizza` (`plain`) | random | random |
+| memorable off | random | random `fresh-WHITE-staff` (`plain` is empty since 1-dec-2026) | random | random |
 
 1. **Generate** (`gen`): NaN `deepseek-v4-flash` lists concrete nouns (98 topics), visible actions
    (32 topics, each marked "reads well alone" / "with an object") and vivid adjectives (24 topics), a–z only.
 2. **Rate** (`rate`): every candidate, plus the pools that were live before, gets a 1–5 picture score and a
    spelling check (accent-stripped forms like `camion`, plurals and verb forms that read as nouns are "bad").
-   Kept: nouns scored 4–5 and verbs and adjectives 3–5 (stricter verbs and adjectives left pools too small to be
-   safe), "ok", 3–8 letters, known to wordfreq (nouns Zipf ≥ 2, verbs and adjectives ≥ 1.5), and in Spanish and
+   Kept since 1-dec-2026 (Rafael: words were too hard and too long, like anorak, refills, tormenta): every slot
+   scored 3–5, "ok", **4–6 letters**, **common** (Zipf ≥ 3 for all slots; it was nouns 2 / others 1.5, with nouns
+   scored 4–5 and 3–8 letters), and in Spanish and
    Portuguese not an accent-stripped spelling: if the word with one accent mark is clearly more common in wordfreq
    (camion → camión, chapeu → chapéu), it is dropped.
 3. **Safety** (`safety`): `deepseek-v4-flash` and `glm5.3-flash` each list words that could offend or upset
@@ -56,11 +67,15 @@ Portuguese an adjective is stored as `masculine|feminine` (same length) and agre
    adjective that follows a noun directly. The first build had nouns (queso, sopa, tofu) and made-up feminine forms
    (higo|higa) that read as broken Spanish (gato-TOFU-baila); 84 ES and 5 PT were dropped. English is not checked:
    a noun before a noun is natural there (stone apple).
-5. **Build** (`build`): writes the memo files and `picture/report.json` (pool sizes and bits per shape).
+5. **Word form** (`formcheck`, 1-dec-2026): `common()` offers frequent 4–6 letter words to the rater as verbs and
+   adjectives, so the pools stay big enough. The rater let wrong forms through (English nouns as adjectives: lawn,
+   video; ES/PT verbs in another tense: ocurra, giraba, decime), so both models answer a strict yes/no and every verb,
+   plus each English adjective that came from `common()`, needs a yes from both.
+6. **Build** (`build`): writes the memo files and `picture/report.json` (pool sizes and bits per shape).
 
 Answers are cached in `picture/` (gitignored), so re-running a stage makes no new calls.
 
 ```
 python3 -m venv venv && ./venv/bin/pip install wordfreq httpx   # nanclient lives in ~/.nan-jobs
-for s in gen rate safety adjcheck build; do ./venv/bin/python picture.py $s; done
+for s in gen rate safety adjcheck formcheck build; do ./venv/bin/python picture.py $s; done
 ```

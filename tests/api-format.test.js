@@ -20,7 +20,7 @@ for (const lang of ['en', 'es', 'pt']) {
   const order = JSON.parse(memo.match(/order:\s*(\{[^}]*\})/)[1]);
   assert.deepStrictEqual(Object.keys(order), ['2', '3', '4', '5'], `${lang}: memo order needs 2..5`);
   const plain = JSON.parse(memo.match(/plain:\s*(\{[^}]*\})/)[1]);
-  assert.deepStrictEqual(plain, { 3: 'NVN' }, `${lang}: memo plain shape should be 3: NVN`);
+  assert.deepStrictEqual(plain, {}, `${lang}: memo plain should be empty (off = random five-letter words, 1-dec-2026)`);
   const memoPools = {};
   for (const c of ['N', 'V', 'S', 'A'].concat(lang === 'en' ? [] : ['F'])) {
     const m = memo.match(new RegExp('\\b' + c + ':\\s*`([^`]*)`'));

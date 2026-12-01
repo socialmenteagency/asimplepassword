@@ -13,7 +13,7 @@
 import glob, json, math, os, re, sys
 sys.path.insert(0, os.path.expanduser('~/.nan-jobs'))
 from nanclient import chat_json, pmap
-from wordfreq import zipf_frequency
+from wordfreq import top_n_list, zipf_frequency
 
 JOB = 'asp-picture'
 OUT = 'picture'
@@ -27,8 +27,9 @@ ORDER = {
     'es': {2: 'NS', 3: 'NAS', 4: 'NAVN', 5: 'NAVNA'},
     'pt': {2: 'NS', 3: 'NAS', 4: 'NAVN', 5: 'NAVNA'},
 }
-# "Make it memorable" off, 3 words: a noun-VERB-noun scene (other word counts stay random site words).
-PLAIN = {3: 'NVN'}
+# "Make it memorable" off: random common 5-letter site words for every count (1-dec-2026, Rafael: fresh-WHITE-staff-3).
+# It was a noun-VERB-noun scene with 3 words (3-nov); with 5-letter words only, that shape got about 100x easier to guess.
+PLAIN = {}
 
 # Read by hand on 23-sep-2026 for the old pools; still never allowed in a memorable password.
 MEMO_DROP = {
@@ -43,6 +44,10 @@ MEMO_DROP = {
 MEMO_DROP['en'] |= set('screws bangs blows rubs stiff moist rubber'.split())
 MEMO_DROP['es'] |= set('chorizo'.split())
 MEMO_DROP['pt'] |= set('rosca pirulito peito'.split())
+# 1-dec-2026: odd in their slot after the common-words rebuild (body-part or technical adjectives, nouns, violent verbs).
+MEMO_DROP['en'] |= set('female facial blonde shoots slaps mocks foxy filthy'.split())
+MEMO_DROP['es'] |= set('online animal cereza visual infiel puesto rumano abusa acosa golpea hiere ofende'.split())
+MEMO_DROP['pt'] |= set('labial dental dorsal bruno creme brega mata agride fere ofende lula'.split())
 
 NOUN_TOPICS = [
     'farm animals', 'pets', 'wild animals', 'sea animals and fish', 'birds', 'insects, bugs and small creatures',
@@ -158,10 +163,32 @@ def gen():
     pmap(lambda t: ask(t[0], t[1], temperature=0.6), tasks, workers=5)
 
 
+# 1-dec-2026: frequent words offered to the rater as verbs and adjectives, so the pools stay big enough
+# once they keep only common 4-6 letter words (topic generation had missed many plain ones: bored, laughs).
+def common(lang):
+    path = f'{OUT}/common-{lang}.json'
+    if not os.path.exists(path):
+        top = [w for w in top_n_list(lang, 100000) if re.fullmatch('[a-z]{4,6}', w) and zipf(w, lang) >= FLOOR['A']]
+        known = lambda b: zipf(b, lang) >= FLOOR['A']
+        if lang == 'en':
+            V = [w for w in top if w.endswith('s') and not w.endswith('ss') and
+                 (known(w[:-1]) or (w.endswith('es') and known(w[:-2])) or (w.endswith('ies') and known(w[:-3] + 'y')))]
+            A = {w: w for w in top if not w.endswith('s')}
+        else:
+            V = [w for w in top if w[-1] in 'ae']
+            A = {w: w[:-1] + 'a' for w in top if w.endswith('o') and zipf(w[:-1] + 'a', lang) >= 2.5}
+            A.update({w: w for w in top if w[-1] in 'elz'})
+        json.dump({'V': V, 'A': A}, open(path, 'w'))
+    return json.load(open(path))
+
+
 def candidates(lang):
-    """Every word to rate: generated words plus the old pools. Returns {'N': {w: g}, 'V': set, 'A': {m: f}}."""
+    """Every word to rate: generated words, the old pools and common(). Returns {'N': {w: g}, 'V': set, 'A': {m: f}}."""
     N, V, A = {}, set(), {}
     old = old_pools(lang)
+    extra = common(lang)
+    V.update(extra['V'])
+    for m, f in extra['A'].items(): A.setdefault(m, f)
     for w in old['N']: N.setdefault(w, '')
     for w in old['V']: V.add(w)
     for w in old['A']: A.setdefault(w, w)
@@ -218,7 +245,8 @@ def rate():
         for kind, ws in lists.items():
             what, rubric = RATE[kind]
             done = ratings(lang, kind)
-            ws = [w for w in ws if w.split('/')[0] not in done]
+            ws = [w for w in ws if w.split('/')[0] not in done and MEMO_LEN[0] <= len(w.split('/')[0]) <= MEMO_LEN[1]
+                  and zipf(w.split('/')[0], lang) >= FLOOR[kind]]
             for i in range(0, len(ws), 100):
                 tasks.append((f'rate/{lang}-{kind}-{ws[i].split("/")[0]}-{len(ws)}',
                               f'These are {name} {what} for random memorable passwords like "brave-APPLE-dances". {rubric} '
@@ -239,11 +267,14 @@ def zipf(w, lang):
     return zipf_frequency(w, lang)
 
 
-# Frequency floors: wordfreq knowing the exact a-z spelling weeds out misspellings and rare words.
-FLOOR = {'N': 2.0, 'V': 1.5, 'A': 1.5}
-# Lowest picture score kept: nouns must be easy to draw; verbs and adjectives may be a bit flatter
-# (talks, curious), or the pools get too small and the passwords too easy to guess.
-PICK = {'N': 4, 'V': 3, 'A': 3}
+# Frequency floors: only common words (1-dec-2026, Rafael: anorak and refills were too hard; they were
+# Zipf 2.1 and 2.7). Zipf 3 is about the 15,000 most common words of each language; common() uses FLOOR['A'].
+FLOOR = {'N': 3.3, 'V': 3.0, 'A': 3.0}   # nouns a notch higher: at 3.0 grouse and fife got in
+# Word lengths in every memorable slot: 4 to 6 letters (1-dec-2026, Rafael: tormenta and encadena were too long).
+MEMO_LEN = (4, 6)
+# Lowest picture score kept: 3 now that the frequency floor keeps words common (it was 4 for nouns);
+# verbs and adjectives may be a bit flatter (talks, curious), or the pools get too small to be safe.
+PICK = {'N': 3, 'V': 3, 'A': 3}
 ACCENTS = {'a': 'áâãà', 'e': 'éê', 'i': 'í', 'o': 'óôõ', 'u': 'úü', 'n': 'ñ', 'c': 'ç'}
 
 
@@ -255,10 +286,11 @@ def stripped(w, lang):
     return any(zipf(w[:i] + a + w[i + 1:], lang) > z + 0.3 for i, ch in enumerate(w) for a in ACCENTS.get(ch, ''))
 
 
-def survivors(lang):
+def survivors(lang, form=True):
     """Words that pass the rating, spelling and frequency checks (before the safety pass)."""
     block = set(w for line in open('blocklist.txt') if not line.startswith('#') for w in line.split()) | MEMO_DROP[lang]
     N, V, A = candidates(lang)
+    block |= {w for w in set(N) | V | set(A) if not MEMO_LEN[0] <= len(w) <= MEMO_LEN[1]}
     rn, rv, ra = ratings(lang, 'N'), ratings(lang, 'V'), ratings(lang, 'A')
     out = {'N': {}, 'V': set(), 'S': set(), 'A': {}}
     for w in N:
@@ -276,8 +308,10 @@ def survivors(lang):
         except (TypeError, IndexError, ValueError):
             ok = False
         if not ok or w in block or zipf(w, lang) < FLOOR['V'] or stripped(w, lang): continue
+        if form and not form_ok(lang, 'V', w): continue
         if int(r[1]) == 1: out['S'].add(w)
         if int(r[2]) == 1: out['V'].add(w)
+    common_a = set(common(lang)['A'])
     for m, f in A.items():
         r = ra.get(m)
         try:
@@ -285,7 +319,8 @@ def survivors(lang):
         except (TypeError, IndexError, ValueError):
             ok = False
         if (ok and m not in block and f not in block and min(zipf(m, lang), zipf(f, lang)) >= FLOOR['A']
-                and not stripped(m, lang) and not stripped(f, lang) and adjective_ok(lang, m)):
+                and not stripped(m, lang) and not stripped(f, lang) and adjective_ok(lang, m)
+                and (not form or lang != 'en' or m not in common_a or form_ok(lang, 'A', m))):
             out['A'][m] = f
     return out
 
@@ -305,12 +340,74 @@ def adjcheck():
     tasks = []
     for lang, name in LANGS.items():
         if lang == 'en': continue
-        _, _, A = candidates(lang)
-        items = [f'{m}/{A[m]}' for m in sorted(A)]
+        A = survivors(lang)['A']   # only words that could make the pool (1-dec-2026: candidates grew with common())
+        adjective_ok(lang, '')
+        items = [f'{m}/{A[m]}' for m in sorted(A) if m not in _ADJ[lang]]
         for i in range(0, len(items), 100):
-            tasks.append((f'adjcheck/{lang}-{i // 100:03d}', ADJCHECK.format(name=name, items=' '.join(items[i:i + 100]))))
+            tasks.append((f'adjcheck/{lang}-x{items[i].split("/")[0]}-{len(items)}', ADJCHECK.format(name=name, items=' '.join(items[i:i + 100]))))
         print(lang, len(items), flush=True)
     pmap(lambda t: ask(t[0], t[1]), tasks, workers=5)
+
+
+# 1-dec-2026: the 1-5 rating let wrong forms through once common() added plain frequent words: English nouns
+# as adjectives (lawn, video) and ES/PT verbs in other tenses (ocurra, giraba, decime). Two models answer a
+# strict yes/no; a verb (any language) or an English adjective is kept only if both say 1.
+FORM = {
+    'V': ('These are {name} words proposed as VERBS for passwords like "{example}": a noun, then a verb in the present '
+          'tense, he/she form. Answer 1 only if the word, exactly as written, is the present-tense indicative '
+          'third-person singular form of a common verb and reads first as a verb ({good}). Answer 0 for any other form '
+          '({bad}), or a word most people read first as a noun or adjective. '
+          'Answer JSON only, every word once: {{{{"word": 1, ...}}}}\nWords: {{words}}'),
+    'A': ('These are English words proposed as ADJECTIVES for passwords like "brave-APPLE-dances". Answer 1 only if the '
+          'word is mainly used as an adjective that describes how someone or something looks, feels or behaves '
+          '(brave, tiny, red, sleepy, bored, shiny). Answer 0 if it is mainly a noun or a verb (lawn, video, food, '
+          'route, freeze), a name, or not an adjective. Answer JSON only, every word once: {{"word": 1, ...}}\nWords: {words}'),
+}
+FORM_V = {
+    'en': ('brave-APPLE-dances', 'dances, kicks, laughs, sleeps', 'plural nouns like hogs, aces, soaps, nurses; past forms'),
+    'es': ('gato-ROJO-baila', 'baila, come, corre, salta', 'subjunctive baile, past bailaba or comió, imperative, '
+           'infinitive, voseo like decime, a verb with an attached pronoun like darte'),
+    'pt': ('gato-VERMELHO-dança', 'dança, come, corre, pula', 'subjunctive dance, past dançava or comeu, imperative, '
+           'infinitive, a verb with an attached pronoun'),
+}
+FORM_MODELS = ('deepseek-v4-flash', 'glm5.3-flash')
+
+
+def form_prompt(lang, kind):
+    if kind == 'A': return FORM['A']
+    ex, good, bad = FORM_V[lang]
+    return FORM['V'].format(name=LANGS[lang], example=ex, good=good, bad=bad)
+
+
+def form_answers(lang, kind, model):
+    out = {}
+    for f in glob.glob(f'{OUT}/form/{lang}-{kind}-{model[:4]}-*.json'):
+        for k, v in json.load(open(f)).items(): out[k.strip().lower()] = str(v)
+    return out
+
+
+def formcheck():
+    tasks = []
+    for lang in LANGS:
+        s = survivors(lang, form=False)
+        todo = {'V': sorted(s['V'] | s['S'])}
+        if lang == 'en': todo['A'] = sorted(set(s['A']) & set(common(lang)['A']))
+        for kind, ws in todo.items():
+            for model in FORM_MODELS:
+                done = form_answers(lang, kind, model)
+                left = [w for w in ws if w not in done]
+                for i in range(0, len(left), 150):
+                    tasks.append((f'form/{lang}-{kind}-{model[:4]}-x{left[i]}-{len(left)}',
+                                  form_prompt(lang, kind).format(words=' '.join(left[i:i + 150])), model))
+            print(lang, kind, len(ws), flush=True)
+    pmap(lambda t: ask(t[0], t[1], model=t[2]), tasks, workers=6)
+
+
+_FORM = {}
+def form_ok(lang, kind, w):
+    key = (lang, kind)
+    if key not in _FORM: _FORM[key] = [form_answers(lang, kind, m) for m in FORM_MODELS]
+    return all(a.get(w) == '1' for a in _FORM[key])
 
 
 _ADJ = {}
@@ -345,8 +442,10 @@ def safety():
         s = survivors(lang)
         ws = sorted(set(s['N']) | s['V'] | s['S'] | set(s['A']) | set(s['A'].values()))
         for model in ('deepseek-v4-flash', 'glm5.3-flash'):
-            for i in range(0, len(ws), 150):
-                tasks.append((f'safety2/{lang}-{model[:4]}-{i // 150:03d}', SAFETY.format(name=name, words=' '.join(ws[i:i + 150])), model))
+            done = scored(lang, model[:4])   # only words this model hasn't scored yet
+            todo = [w for w in ws if w not in done]
+            for i in range(0, len(todo), 150):
+                tasks.append((f'safety2/{lang}-{model[:4]}-x{todo[i]}-{len(todo)}', SAFETY.format(name=name, words=' '.join(todo[i:i + 150])), model))
         print(lang, len(ws), flush=True)
     pmap(lambda t: ask(t[0], t[1], model=t[2]), tasks, workers=6)
     # A batch the provider's filter blocks (or that doesn't parse) is split until each piece
@@ -366,6 +465,13 @@ def safety():
     pmap(retry, tasks, workers=6)
 
 
+def scored(lang, model):
+    out = set()
+    for f in glob.glob(f'{OUT}/safety2/{lang}-{model}-*.json'):
+        out |= {w.strip().lower() for w in json.load(open(f))}
+    return out
+
+
 def flagged(lang):
     """Words either model rated DROP_AT or more: {word: [score, ...]}."""
     scores = {}
@@ -374,6 +480,11 @@ def flagged(lang):
             try: scores.setdefault(w.strip().lower(), []).append(int(v))
             except (TypeError, ValueError): scores.setdefault(w.strip().lower(), []).append(DROP_AT)
     return {w: v for w, v in scores.items() if max(v) >= DROP_AT}
+
+
+def five(lang):
+    """Size of the site's 5-letter pool: what "Make it memorable" off draws from (common5.py builds it)."""
+    return len(re.search(r'\n  5: `([^`]*)`', open(f'../../site/words-{lang}.js').read())[1].split())
 
 
 def build():
@@ -405,11 +516,11 @@ def build():
             fh.write('};\n')
         n = {k: len(v) for k, v in data.items()}
         bits = lambda shape: round(math.log2(10 * math.prod(n[c] for c in shape)), 1)
-        report[lang] = dict(n, flagged=len(flags), bits={'memorable-3': bits(ORDER[lang][3]), 'off-3': bits(PLAIN[3]),
+        report[lang] = dict(n, flagged=len(flags), bits={'memorable-3': bits(ORDER[lang][3]), 'off-3': round(math.log2(10 * five(lang) ** 3), 1),
                                                          'memorable-4': bits(ORDER[lang][4]), 'memorable-5': bits(ORDER[lang][5])})
     json.dump(report, open(f'{OUT}/report.json', 'w'), indent=1)
     print(json.dumps(report, indent=1))
 
 
 if __name__ == '__main__':
-    {'gen': gen, 'rate': rate, 'safety': safety, 'adjcheck': adjcheck, 'build': build}[sys.argv[1]]()
+    {'gen': gen, 'rate': rate, 'safety': safety, 'adjcheck': adjcheck, 'formcheck': formcheck, 'build': build}[sys.argv[1]]()
