@@ -176,7 +176,7 @@
   if (!memoReady()) s.memo = false;
   function loadMemo(done) {
     memoScript = document.createElement('script');
-    memoScript.src = '/memo-' + lang + '.js?v=2';
+    memoScript.src = '/memo-' + lang + '.js?v=3';
     memoScript.addEventListener('load', done);
     // A failed load can be retried with the next click.
     memoScript.addEventListener('error', function () { memoScript.remove(); memoScript = null; });
@@ -364,7 +364,7 @@
           separator: { type: 'string', maxLength: 3, description: 'Between words: up to 3 symbols, no letters or digits. Default "-"; "" for none.' },
           number: { type: 'boolean', description: 'End with a digit. Default true.' },
           max_length: { type: 'integer', minimum: 1, maximum: 99, description: 'Longest allowed password, if the service limits it. Words get shorter to fit.' },
-          memorable: { type: 'boolean', description: 'Arrange the words as a tiny picture that is easier to remember: adjective, noun, verb with 3 words (brave-APPLE-dances-3); with 4 or 5 words a whole scene (brave-APPLE-hugs-cactus-3). Default true (false with 2 words). Off, 3 words come as noun-VERB-noun (panda-KICKS-pizza-3) and 2, 4 or 5 as random words.' }
+          memorable: { type: 'boolean', description: 'Arrange the words as a tiny picture that is easier to remember: adjective, noun, verb with 3 words (brave-APPLE-dances-3); with 4 or 5 words a whole scene (brave-APPLE-hugs-cactus-3). Default true (false with 2 words). Off, the words are random common five-letter words (fresh-WHITE-staff-3).' }
         }
       },
       annotations: { readOnlyHint: true },
