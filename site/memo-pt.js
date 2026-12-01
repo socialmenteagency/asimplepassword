@@ -97,13 +97,13 @@ treme troca urge vaza vende veste viaja vibra vira visita volta vota
 `,
   A: `
 aberto|aberta aceso|acesa adulto|adulta afiado|afiada agente agudo|aguda alegre alerta alto|alta aluno|aluna alvo|alva amargo|amarga amigo|amiga amplo|ampla animal antigo|antiga assado|assada atento|atenta ativo|ativa azul
-baixo|baixa batido|batida bege belo|bela bonito|bonita bovino|bovina branco|branca bravo|brava bronze brutal bruto|bruta calado|calada calmo|calma canino|canina careca caribe caro|cara casado|casada cheio|cheia chique
-choco|choca cinza claro|clara colado|colada comido|comida coral cozido|cozida criado|criada cruel curto|curta dado|dada danado|danada deluxe divino|divina doce doido|doida duplo|dupla duro|dura enorme escuro|escura
-exato|exata facial fake falido|falida falso|falsa famoso|famosa fatal feliz feroz fino|fina firme floral fofo|fofa forte fraco|fraca frio|fria frito|frita fundo|funda furado|furada gasto|gasta
-gelado|gelada gentil grande gringo|gringa grosso|grossa hippie hostil humano|humana idoso|idosa imenso|imensa irado|irada jogado|jogada jovem largo|larga lavado|lavada lento|lenta levado|levada leve ligado|ligada limpo|limpa
-lindo|linda liso|lisa loiro|loira longo|longa lotado|lotada louro|loura lunar macio|macia maduro|madura manso|mansa marrom meigo|meiga metido|metida mimado|mimada mirim mole moreno|morena morno|morna mudo|muda mural
-natal naval neutro|neutra novato|novata novo|nova oculto|oculta ousado|ousada oval parado|parada pegado|pegada pesado|pesada picado|picada plano|plana podre poente postal pronto|pronta puxado|puxada quente quieto|quieta
-raso|rasa reto|reta rival rosa rosado|rosada roxo|roxa ruivo|ruiva santo|santa seco|seca seguro|segura sereno|serena severo|severa solto|solta sonoro|sonora suave subido|subida sujo|suja sumido|sumida surdo|surda temido|temida
-tenso|tensa tinto|tinta tolo|tola torto|torta tosco|tosca tribal triplo|tripla unido|unida urbano|urbana usado|usada vasto|vasta vazio|vazia veloz verde vivo|viva xadrez
+baixo|baixa batido|batida bege belo|bela bonito|bonita bovino|bovina branco|branca bravo|brava bronze brutal bruto|bruta calado|calada calmo|calma canino|canina careca caro|cara casado|casada cheio|cheia chique choco|choca
+cinza claro|clara colado|colada comido|comida coral cozido|cozida criado|criada cruel curto|curta dado|dada danado|danada deluxe divino|divina doce doido|doida duplo|dupla duro|dura enorme escuro|escura exato|exata
+fake falido|falida falso|falsa famoso|famosa fatal feliz feroz fino|fina firme floral fofo|fofa forte fraco|fraca frio|fria frito|frita fundo|funda furado|furada gasto|gasta gelado|gelada gentil
+grande gringo|gringa grosso|grossa hippie hostil humano|humana idoso|idosa imenso|imensa irado|irada jogado|jogada jovem largo|larga lavado|lavada lento|lenta levado|levada leve ligado|ligada limpo|limpa lindo|linda liso|lisa
+loiro|loira longo|longa lotado|lotada louro|loura lunar macio|macia maduro|madura manso|mansa marrom meigo|meiga metido|metida mimado|mimada mirim mole moreno|morena morno|morna mudo|muda mural natal naval
+neutro|neutra novato|novata novo|nova oculto|oculta ousado|ousada oval parado|parada pegado|pegada pesado|pesada picado|picada plano|plana podre poente postal pronto|pronta puxado|puxada quente quieto|quieta raso|rasa reto|reta
+rival rosa rosado|rosada roxo|roxa ruivo|ruiva santo|santa seco|seca seguro|segura sereno|serena severo|severa solto|solta sonoro|sonora suave subido|subida sujo|suja sumido|sumida surdo|surda temido|temida tenso|tensa tinto|tinta
+tolo|tola torto|torta tosco|tosca tribal triplo|tripla unido|unida urbano|urbana usado|usada vasto|vasta vazio|vazia veloz verde vivo|viva xadrez
 `
 };

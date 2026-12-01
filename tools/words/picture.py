@@ -46,8 +46,8 @@ MEMO_DROP['es'] |= set('chorizo'.split())
 MEMO_DROP['pt'] |= set('rosca pirulito peito'.split())
 # 1-dec-2026: odd in their slot after the common-words rebuild (body-part or technical adjectives, nouns, violent verbs).
 MEMO_DROP['en'] |= set('female facial blonde shoots slaps mocks foxy filthy'.split())
-MEMO_DROP['es'] |= set('online animal cereza visual infiel puesto rumano abusa acosa golpea hiere ofende'.split())
-MEMO_DROP['pt'] |= set('labial dental dorsal bruno creme brega mata agride fere ofende lula'.split())
+MEMO_DROP['es'] |= set('online animal cereza visual infiel puesto rumano abusa acosa golpea hiere ofende facial dental dorsal polaco apache caribe'.split())
+MEMO_DROP['pt'] |= set('labial dental dorsal bruno creme brega mata agride fere ofende lula facial caribe'.split())
 
 NOUN_TOPICS = [
     'farm animals', 'pets', 'wild animals', 'sea animals and fish', 'birds', 'insects, bugs and small creatures',

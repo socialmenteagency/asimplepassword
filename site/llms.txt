@@ -38,7 +38,7 @@ Privacy, honestly: the page's generator runs in the visitor's browser and sends 
 
 ## Strength, honestly
 
-- Against an attacker who knows the method, the default (3 words + digit, "Make it memorable" on) has about 31 bits of entropy in English, 29 in Spanish and 28.5 in Portuguese: about 2.3 billion combinations in English, 490 million in Spanish and 370 million in Portuguese.
+- Against an attacker who knows the method, the default (3 words + digit, "Make it memorable" on) has about 31 bits of entropy in English, 29 in Spanish and 28.5 in Portuguese: about 2.3 billion combinations in English, 470 million in Spanish and 370 million in Portuguese.
 - With "Make it memorable" off, 3 words + digit has about 35 bits in English and 34 in Spanish and in Portuguese: about 38 billion combinations in English, 17 billion in Spanish and 21 billion in Portuguese.
 - 4 words with "Make it memorable" on: about 41 bits in English, 38.5 in Spanish and 38 in Portuguese.
 - That is much harder to guess than typical invented passwords (names, dates, phrases such as John131824 or Iamhappy2023). For email or banking, use 4 or 5 words, and a password manager.

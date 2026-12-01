@@ -101,16 +101,15 @@ suena sufre sujeta tala tarda tiende tira toca tolera toma topa trae traga tuite
 viene vierte vigila viste vive voltea vota vuela vuelca vuelve yace
 `,
   A: `
-activo|activa adulto|adulta aguado|aguada agudo|aguda alegre alerta alto|alta amable amante amargo|amarga amplio|amplia ancho|ancha apache asado|asada astuto|astuta atado|atada atento|atenta atroz audaz azul
-bajo|baja batido|batida bebido|bebida bello|bella blanco|blanca blando|blanda bonito|bonita borde bravo|brava bronco|bronca brusco|brusca brutal bueno|buena calvo|calva canela canino|canina canso|cansa caribe caro|cara casado|casada
-casero|casera celoso|celosa chico|chica ciego|ciega claro|clara cocido|cocida coral corto|corta crema crudo|cruda cruel deluxe denso|densa dental divino|divina doble dorado|dorada dorsal dulce duro|dura
-echado|echada enorme escaso|escasa espeso|espesa exacto|exacta facial falso|falsa famoso|famosa feliz feroz fiero|fiera fino|fina firme flojo|floja floral fluido|fluida fresco|fresca frito|frita fuerte fugaz
-gemelo|gemela grande gris grueso|gruesa guapo|guapa guiado|guiada harto|harta hecho|hecha helado|helada hippie hondo|honda hostil hueco|hueca humano|humana inerte infame joven jugoso|jugosa largo|larga lejano|lejana
-lento|lenta ligero|ligera lila limpio|limpia lindo|linda liso|lisa listo|lista llano|llana lleno|llena lujoso|lujosa maduro|madura malo|mala manso|mansa marino|marina masivo|masiva mate medio|media menudo|menuda metido|metida minero|minera
-mixto|mixta mojado|mojada molido|molida mono|mona morado|morada movido|movida mudo|muda mural nevado|nevada obrero|obrera odioso|odiosa oliva opaco|opaca oscuro|oscura oval pardo|parda pelado|pelada peludo|peluda picado|picada pillo|pilla
-plano|plana pobre poco|poca polaco|polaca polar postal puro|pura quieto|quieta quinto|quinta raro|rara recto|recta reptil ritual rival rojo|roja romo|roma rosa rosado|rosada roto|rota rubio|rubia
-rudo|ruda rural salado|salada salvo|salva sano|sana santo|santa seco|seca sereno|serena severo|severa sobrio|sobria solito|solita solo|sola sonoro|sonora sordo|sorda suave sucio|sucia suelto|suelta sumiso|sumisa sumo|suma tapado|tapada
-tenso|tensa tenue tibio|tibia tierno|tierna tinto|tinta torpe tribal turbio|turbia urbano|urbana usado|usada vacuno|vacuna vago|vaga vasto|vasta vecino|vecina veloz verde viejo|vieja viral viudo|viuda vivido|vivida
-vivo|viva vocal zurdo|zurda
+activo|activa adulto|adulta aguado|aguada agudo|aguda alegre alerta alto|alta amable amante amargo|amarga amplio|amplia ancho|ancha asado|asada astuto|astuta atado|atada atento|atenta atroz audaz azul bajo|baja
+batido|batida bebido|bebida bello|bella blanco|blanca blando|blanda bonito|bonita borde bravo|brava bronco|bronca brusco|brusca brutal bueno|buena calvo|calva canela canino|canina canso|cansa caro|cara casado|casada casero|casera celoso|celosa
+chico|chica ciego|ciega claro|clara cocido|cocida coral corto|corta crema crudo|cruda cruel deluxe denso|densa divino|divina doble dorado|dorada dulce duro|dura echado|echada enorme escaso|escasa espeso|espesa
+exacto|exacta falso|falsa famoso|famosa feliz feroz fiero|fiera fino|fina firme flojo|floja floral fluido|fluida fresco|fresca frito|frita fuerte fugaz gemelo|gemela grande gris grueso|gruesa guapo|guapa
+guiado|guiada harto|harta hecho|hecha helado|helada hippie hondo|honda hostil hueco|hueca humano|humana inerte infame joven jugoso|jugosa largo|larga lejano|lejana lento|lenta ligero|ligera lila limpio|limpia lindo|linda
+liso|lisa listo|lista llano|llana lleno|llena lujoso|lujosa maduro|madura malo|mala manso|mansa marino|marina masivo|masiva mate medio|media menudo|menuda metido|metida minero|minera mixto|mixta mojado|mojada molido|molida mono|mona morado|morada
+movido|movida mudo|muda mural nevado|nevada obrero|obrera odioso|odiosa oliva opaco|opaca oscuro|oscura oval pardo|parda pelado|pelada peludo|peluda picado|picada pillo|pilla plano|plana pobre poco|poca polar postal
+puro|pura quieto|quieta quinto|quinta raro|rara recto|recta reptil ritual rival rojo|roja romo|roma rosa rosado|rosada roto|rota rubio|rubia rudo|ruda rural salado|salada salvo|salva sano|sana santo|santa
+seco|seca sereno|serena severo|severa sobrio|sobria solito|solita solo|sola sonoro|sonora sordo|sorda suave sucio|sucia suelto|suelta sumiso|sumisa sumo|suma tapado|tapada tenso|tensa tenue tibio|tibia tierno|tierna tinto|tinta torpe
+tribal turbio|turbia urbano|urbana usado|usada vacuno|vacuna vago|vaga vasto|vasta vecino|vecina veloz verde viejo|vieja viral viudo|viuda vivido|vivida vivo|viva vocal zurdo|zurda
 `
 };
