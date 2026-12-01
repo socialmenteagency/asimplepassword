@@ -25,25 +25,24 @@ gelo gema genro gesso globo golfe golfo goma gorila gota grade grama grau grelha
 haste homem hora horta horto hotel humano iate idosa idoso ilha inseto isca jade janela jardim jato jaula joelho jogo
 jornal juba juiz lago lagoa laje lama lancha lanche laser lata lava leite leito leitor leme lenha lente leoa leque
 letra libra licor lima linha lira lista litro livro lixo lobo loja lona lote louro luar luta luva maca magia
-mago mala malha mancha manga mano manta manto manual mapa marca marcha marfim maria marido marina marrom massa mastro mato
-medula meia membro menina menino mesa mestre metal metro milha milho mimo mina mira modelo moeda moinho molde molho monge
-monte morro mosca moto motor mouse muda mula mulher mundo mural muro musa museu nariz nata natal nave navio neon
-nervo neta neto neve nicho ninho ninja noite noiva noivo nora nota novela nuca nuvem objeto obra oceano olho oliva
-ombro onda orelha orla osso ouro outono ouvido ovelha pacote pagode painel palco palha palito palma panda panela pano papai
-papel papo parede parque passo pasta pastel pastor pata pato pedal pedra pegada peixe pele pelo pente pepino pera perfil
-perna peru peruca pesca peso pessoa piano picada pico pijama pilar pilha piloto pincel pingo pinho pino pinta pintor pipa
-pipoca pirata pires piso pista pizza placa placar planta pneu poeira poema poeta polo polvo pomba pombo ponta ponte ponto
-popa porco porta portal porto postal poste poster posto pote poupa pouso povo prado praga praia prata prato prego presa
-prima primo prisma proa prova pudim pulso puma punho quadra quadro quarto queijo queixo quilo radar rainha raio raiz ralo
-ramal ramo rampa rapaz raposa rato recado recibo recife rede regata remo renda reta riacho ringue riso roca rocha roda
-rolo rosa rosto roupa roxo rubi saca sacada sacola saia sala salada saliva salsa salto salva samba sapato sapo sauna
-seda seis selo selva semana senha senhor sensor sereia serra seta sete sexta sino siri skate sogra sogro soja solo
-sombra sonda sopa soro subida suco suor surf tabela tablet taco tamara tambor tampa tanque tapete tatu teatro tecido tecla
-teia tela tenda terno terra testa teto texto tigela tigre tijolo tina tinta tira toalha toca tocha toco tomada tomate
-topo torno torre torta tosse touro traje tranca trator trava trave trem trevo trigo trilha trilho tronco trono tubo tucano
-turbo umbigo unha urso usina vaca vacina vala vale vapor vara vaso veia vela veludo venda vento ventre verde verme
-verso veste viagem vidro vieira vigia vila vinil viola visita vista volta volume webcam xadrez xarope xeque zebra zero zinco
-zumbi
+mago mala malha mancha manga mano manta manto manual mapa marca marcha marfim marido marina marrom massa mastro mato medula
+meia membro menina menino mesa mestre metal metro milha milho mimo mina mira modelo moeda moinho molde molho monge monte
+morro mosca moto motor mouse muda mula mulher mundo mural muro musa museu nariz nata natal nave navio neon nervo
+neta neto neve nicho ninho ninja noite noiva noivo nora nota novela nuca nuvem objeto obra oceano olho oliva ombro
+onda orelha orla osso ouro outono ouvido ovelha pacote pagode painel palco palha palito palma panda panela pano papai papel
+papo parede parque passo pasta pastel pastor pata pato pedal pedra pegada peixe pele pelo pente pepino pera perfil perna
+peru peruca pesca peso pessoa piano picada pico pijama pilar pilha piloto pincel pingo pinho pino pinta pintor pipa pipoca
+pirata pires piso pista pizza placa placar planta pneu poeira poema poeta polo polvo pomba pombo ponta ponte ponto popa
+porco porta portal porto postal poste poster posto pote poupa pouso povo prado praga praia prata prato prego presa prima
+primo prisma proa prova pudim pulso puma punho quadra quadro quarto queijo queixo quilo radar rainha raio raiz ralo ramal
+ramo rampa rapaz raposa rato recado recibo recife rede regata remo renda reta riacho ringue riso roca rocha roda rolo
+rosa rosto roupa roxo rubi saca sacada sacola saia sala salada saliva salsa salto salva samba sapato sapo sauna seda
+seis selo selva semana senha senhor sensor sereia serra seta sete sexta sino siri skate sogra sogro soja solo sombra
+sonda sopa soro subida suco suor surf tabela tablet taco tamara tambor tampa tanque tapete tatu teatro tecido tecla teia
+tela tenda terno terra testa teto texto tigela tigre tijolo tina tinta tira toalha toca tocha toco tomada tomate topo
+torno torre torta tosse touro traje tranca trator trava trave trem trevo trigo trilha trilho tronco trono tubo tucano turbo
+umbigo unha urso usina vaca vacina vala vale vapor vara vaso veia vela veludo venda vento ventre verde verme verso
+veste viagem vidro vieira vigia vila vinil viola visita vista volta volume webcam xadrez xarope xeque zebra zero zinco zumbi
 `,
   F: `
 abelha adega adulta agenda agulha aldeia alface aluna amiga amora angra antena aranha arara areia arena argila atriz aurora autora
@@ -56,14 +55,14 @@ face fada faixa farda farofa fatia febre feira fenda fera festa fibra ficha figu
 flora foca folha fonte forma fossa foto fralda franja frase freira frente fruta funda gaiola gaita gala garota garra gata
 gaveta gema goma gota grade grama grelha gripe gruta haste hora horta idosa ilha isca jade janela jaula juba lagoa
 laje lama lancha lata lava lenha lente leoa letra libra lima linha lira lista loja lona luta luva maca magia
-mala malha mancha manga manta marca marcha maria marina massa medula meia menina mesa milha mina mira moeda mosca moto
-muda mula mulher musa nata nave neta neve noite noiva nora nota novela nuca nuvem obra oliva onda orelha orla
-ovelha palha palma panela parede pasta pata pedra pegada pele pera perna peruca pesca pessoa picada pilha pinta pipa pipoca
-pista pizza placa planta poeira pomba ponta ponte popa porta poupa praga praia prata presa prima proa prova quadra rainha
-raiz rampa raposa rede regata renda reta roca rocha roda rosa roupa saca sacada sacola saia sala salada saliva salsa
-salva sauna seda selva semana senha sereia serra seta sexta sogra soja sombra sonda sopa subida tabela tamara tampa tecla
-teia tela tenda terra testa tigela tina tinta tira toalha toca tocha tomada torre torta tosse tranca trava trave trilha
-unha usina vaca vacina vala vara veia vela venda veste viagem vieira vila viola visita vista volta webcam zebra
+mala malha mancha manga manta marca marcha marina massa medula meia menina mesa milha mina mira moeda mosca moto muda
+mula mulher musa nata nave neta neve noite noiva nora nota novela nuca nuvem obra oliva onda orelha orla ovelha
+palha palma panela parede pasta pata pedra pegada pele pera perna peruca pesca pessoa picada pilha pinta pipa pipoca pista
+pizza placa planta poeira pomba ponta ponte popa porta poupa praga praia prata presa prima proa prova quadra rainha raiz
+rampa raposa rede regata renda reta roca rocha roda rosa roupa saca sacada sacola saia sala salada saliva salsa salva
+sauna seda selva semana senha sereia serra seta sexta sogra soja sombra sonda sopa subida tabela tamara tampa tecla teia
+tela tenda terra testa tigela tina tinta tira toalha toca tocha tomada torre torta tosse tranca trava trave trilha unha
+usina vaca vacina vala vara veia vela venda veste viagem vieira vila viola visita vista volta webcam zebra
 `,
   V: `
 abaixa abala abate abre abriga acaba acalma acende acerta acolhe acusa admira adora adota afasta afunda agarra agita agrada agrava
@@ -100,10 +99,10 @@ aberto|aberta aceso|acesa adulto|adulta afiado|afiada agente agudo|aguda alegre 
 baixo|baixa batido|batida bege belo|bela bonito|bonita bovino|bovina branco|branca bravo|brava bronze brutal bruto|bruta calado|calada calmo|calma canino|canina careca caro|cara casado|casada cheio|cheia chique choco|choca
 cinza claro|clara colado|colada comido|comida coral cozido|cozida criado|criada cruel curto|curta dado|dada danado|danada deluxe divino|divina doce doido|doida duplo|dupla duro|dura enorme escuro|escura exato|exata
 fake falido|falida falso|falsa famoso|famosa fatal feliz feroz fino|fina firme floral fofo|fofa forte fraco|fraca frio|fria frito|frita fundo|funda furado|furada gasto|gasta gelado|gelada gentil
-grande gringo|gringa grosso|grossa hippie hostil humano|humana idoso|idosa imenso|imensa irado|irada jogado|jogada jovem largo|larga lavado|lavada lento|lenta levado|levada leve ligado|ligada limpo|limpa lindo|linda liso|lisa
-loiro|loira longo|longa lotado|lotada louro|loura lunar macio|macia maduro|madura manso|mansa marrom meigo|meiga metido|metida mimado|mimada mirim mole moreno|morena morno|morna mudo|muda mural natal naval
-neutro|neutra novato|novata novo|nova oculto|oculta ousado|ousada oval parado|parada pegado|pegada pesado|pesada picado|picada plano|plana podre poente postal pronto|pronta puxado|puxada quente quieto|quieta raso|rasa reto|reta
-rival rosa rosado|rosada roxo|roxa ruivo|ruiva santo|santa seco|seca seguro|segura sereno|serena severo|severa solto|solta sonoro|sonora suave subido|subida sujo|suja sumido|sumida surdo|surda temido|temida tenso|tensa tinto|tinta
-tolo|tola torto|torta tosco|tosca tribal triplo|tripla unido|unida urbano|urbana usado|usada vasto|vasta vazio|vazia veloz verde vivo|viva xadrez
+grande grosso|grossa hippie hostil humano|humana idoso|idosa imenso|imensa irado|irada jogado|jogada jovem largo|larga lavado|lavada lento|lenta levado|levada leve ligado|ligada limpo|limpa lindo|linda liso|lisa loiro|loira
+longo|longa lotado|lotada louro|loura lunar macio|macia maduro|madura manso|mansa marrom meigo|meiga metido|metida mimado|mimada mirim mole moreno|morena morno|morna mudo|muda mural natal naval neutro|neutra
+novato|novata novo|nova oculto|oculta ousado|ousada oval parado|parada pegado|pegada pesado|pesada picado|picada plano|plana podre poente postal pronto|pronta puxado|puxada quente quieto|quieta raso|rasa reto|reta rival
+rosa rosado|rosada roxo|roxa ruivo|ruiva santo|santa seco|seca seguro|segura sereno|serena severo|severa solto|solta sonoro|sonora suave subido|subida sujo|suja sumido|sumida surdo|surda temido|temida tenso|tensa tinto|tinta tolo|tola
+torto|torta tosco|tosca tribal triplo|tripla unido|unida urbano|urbana usado|usada vasto|vasta vazio|vazia veloz verde vivo|viva xadrez
 `
 };
